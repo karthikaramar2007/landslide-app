@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ഉരുൾപൊട്ടൽ അലേർട്ട് AI</string>
+    <string name="app_subtitle">വടക്കുകിഴക്കൻ ഇന്ത്യക്കായുള്ള AI മുൻകരുതൽ സംവിധാനം</string>
+    <string name="login_title">സൈൻ ഇൻ ചെയ്യുക</string>
+    <string name="login_welcome">വടക്കുകിഴക്കൻ ഇന്ത്യ ഉരുൾപൊട്ടൽ ദുരന്തനിവാരണം</string>
+    <string name="email_or_user_id">ഇമെയിൽ / യൂസർ ഐഡി</string>
+    <string name="password">പാസ്‌വേഡ്</string>
+    <string name="login_button">ലോഗിൻ</string>
+    <string name="select_role">റോൾ തിരഞ്ഞെടുക്കുക</string>
+    <string name="role_field_officer">ഫീൽഡ് ഓഫീസർ</string>
+    <string name="role_citizen">പൗരൻ</string>
+    <string name="nav_home">ഹോം</string>
+    <string name="nav_map">മാപ്പ്</string>
+    <string name="nav_tasks">ടാസ്കുകൾ</string>
+    <string name="nav_report">റിപ്പോർട്ട്</string>
+    <string name="nav_my_reports">എന്റെ റിപ്പോർട്ടുകൾ</string>
+    <string name="nav_alerts">അലേർട്ടുകൾ</string>
+    <string name="nav_profile">പ്രൊഫൈൽ</string>
+    <string name="incident_landslide">ഉരുൾപൊട്ടൽ</string>
+    <string name="incident_crack">വിള്ളൽ</string>
+    <string name="incident_slope_movement">മണ്ണൊലിപ്പ് ചലനം</string>
+    <string name="incident_road_blockage">റോഡ് തടസ്സം</string>
+    <string name="incident_rockfall">പാറ വീഴ്ച</string>
+    <string name="incident_flooding">പെട്ടെന്നുള്ള വെള്ളപ്പൊക്കം</string>
+    <string name="take_photo">ഫോട്ടോ എടുക്കുക</string>
+    <string name="submit_report">റിപ്പോർട്ട് സമർപ്പിക്കുക</string>
+    <string name="profile_sync_center">സിങ്ക് സെന്റർ</string>
+    <string name="profile_app_language">ആപ്പ് ഭാഷ</string>
+    <string name="profile_settings">സെറ്റിംഗ്സ്</string>
+    <string name="profile_notifications">അറിയിപ്പുകൾ</string>
+    <string name="profile_help_guide">സഹായവും മാർഗ്ഗനിർദ്ദേശവും</string>
+    <string name="logout">ലോഗ് ഔട്ട്</string>
+</resources>

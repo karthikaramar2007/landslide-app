@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಭೂಕುಸಿತ ಅಲರ್ಟ್ AI</string>
+    <string name="app_subtitle">ಈಶಾನ್ಯ ಭಾರತಕ್ಕಾಗಿ AI-ಆಧಾರಿತ ಮುನ್ನೆಚ್ಚರಿಕೆ ವ್ಯವಸ್ಥೆ</string>
+    <string name="login_title">ಸೈನ್ ಇನ್ ಮಾಡಿ</string>
+    <string name="login_welcome">ಈಶಾನ್ಯ ಭಾರತ ಭೂಕುಸಿತ ಅಪಾಯ ನಿರ್ವಹಣೆ</string>
+    <string name="email_or_user_id">ಇಮೇಲ್ / ಬಳಕೆದಾರ ಐಡಿ</string>
+    <string name="password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="login_button">ಲಾಗಿನ್</string>
+    <string name="select_role">ಪಾತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="role_field_officer">ಫೀಲ್ಡ್ ಅಧಿಕಾರಿ</string>
+    <string name="role_citizen">ನಾಗರಿಕ</string>
+    <string name="nav_home">ಹೋಮ್</string>
+    <string name="nav_map">ನಕ್ಷೆ</string>
+    <string name="nav_tasks">ಕಾರ್ಯಗಳು</string>
+    <string name="nav_report">ವರದಿ</string>
+    <string name="nav_my_reports">ನನ್ನ ವರದಿಗಳು</string>
+    <string name="nav_alerts">ಅಲರ್ಟ್‌ಗಳು</string>
+    <string name="nav_profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="incident_landslide">ಭೂಕುಸಿತ</string>
+    <string name="incident_crack">ಬಿರುಕು</string>
+    <string name="incident_slope_movement">ಇಳಿಜಾರಿನ ಚಲನೆ</string>
+    <string name="incident_road_blockage">ರಸ್ತೆ ತಡೆ</string>
+    <string name="incident_rockfall">ಕಲ್ಲು ಬಂಡೆಗಳ ಕುಸಿತ</string>
+    <string name="incident_flooding">ದಿಢೀರ್ ಪ್ಲವನ</string>
+    <string name="take_photo">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="submit_report">ವರದಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="profile_sync_center">ಸಿಂಕ್ ಸೆಂಟರ್</string>
+    <string name="profile_app_language">ಆ್ಯಪ್ ಭಾಷೆ</string>
+    <string name="profile_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="profile_notifications">ಸೂಚನೆಗಳು</string>
+    <string name="profile_help_guide">ಸಹಾಯ ಮತ್ತು ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="logout">ಲಾಗ್‌ಔಟ್</string>
+</resources>

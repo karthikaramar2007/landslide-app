@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Field Risk Map - Landslide Alert AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#005139",
+                        "tertiary-container": "#c5447f",
+                        "tertiary-fixed": "#ffd9e4",
+                        "primary": "#006c0c",
+                        "inverse-on-surface": "#f0f0f3",
+                        "inverse-surface": "#2f3133",
+                        "primary-fixed-dim": "#77dd6a",
+                        "surface-container-high": "#e8e8ea",
+                        "surface-variant": "#e2e2e5",
+                        "outline": "#6f7a6a",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#002115",
+                        "error": "#ba1a1a",
+                        "secondary": "#006c4d",
+                        "surface-container": "#eeeef0",
+                        "surface-container-highest": "#e2e2e5",
+                        "on-primary-container": "#f8fff0",
+                        "primary-fixed": "#92fa83",
+                        "tertiary": "#a52a66",
+                        "outline-variant": "#becab7",
+                        "on-surface": "#1a1c1e",
+                        "secondary-container": "#86f8c8",
+                        "surface-container-low": "#f3f3f6",
+                        "on-tertiary-container": "#fffbff",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#86f8c8",
+                        "background": "#f9f9fc",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#69dbad",
+                        "critical": "#D32F2F",
+                        "surface": "#FFFFFF",
+                        "inverse-primary": "#77dd6a",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#006e0c",
+                        "on-primary-fixed": "#002201",
+                        "on-surface-variant": "#3f4a3b",
+                        "surface-bright": "#f9f9fc",
+                        "primary-container": "#1c871e",
+                        "on-secondary-container": "#007352",
+                        "on-background": "#1a1c1e",
+                        "on-primary-fixed-variant": "#005307",
+                        "on-tertiary-fixed-variant": "#890f50",
+                        "on-tertiary": "#ffffff",
+                        "safety": "#228B22",
+                        "mint-accent": "#E8F5E9",
+                        "tertiary-fixed-dim": "#ffb0cc",
+                        "warning": "#F57C00",
+                        "on-tertiary-fixed": "#3e0020",
+                        "surface-dim": "#dadadc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "8px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "xl": "32px",
+                        "sm": "12px",
+                        "lg": "24px",
+                        "margin-desktop": "32px",
+                        "md": "16px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Space Grotesk"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Space Grotesk"],
+                        "data-mono": ["Inter"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "data-mono": ["14px", { "lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .map-bg {
+            background-color: #e5e7eb;
+            background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        
+        /* Map Polygons */
+        .polygon-high {
+            fill: rgba(211, 47, 47, 0.2);
+            stroke: #D32F2F;
+            stroke-width: 2;
+        }
+        .polygon-moderate {
+            fill: rgba(245, 124, 0, 0.2);
+            stroke: #F57C00;
+            stroke-width: 2;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md h-screen w-screen overflow-hidden flex flex-col relative">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface text-primary dark:text-primary-fixed-dim docked full-width top-0 bg-surface-container-low dark:bg-surface-container-low flat no shadows flex justify-between items-center w-full px-gutter h-16 fixed top-0 left-0 z-50">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-variant transition-colors duration-150 text-outline">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</button>
+<div class="font-headline-sm text-headline-sm font-bold tracking-tighter text-on-surface dark:text-on-surface text-center flex-1"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpD8ez1Srf-WWyPtcfIzfWDU_qs-khmaYCShaEoyD_SB3jsMnu-qxJkknnLMFq19HW-w6xBGk3nfyUL0tCCnwMR77tc1h3hmHc2mN2tRASKp55PVkmubvfOqVRcySgC5G8rAh03X4pESD42xH6I8j9dbw_PYZ6VDFJfh796wnXNkRnxTI8U2oX6wt7xsq_i0aw_0u5K45lVvqqVuo6F_ML331obvgZ7OUWLrkFJFvyXAjbX7wYDbzc" alt="Landslide Alert AI New Logo" class="h-8 mx-auto object-contain"></div>
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-variant transition-colors duration-150 text-outline">
+<span class="material-symbols-outlined" data-icon="sync">sync</span>
+</button>
+</header>
+<!-- Main Content Area (Map Canvas) -->
+<main class="flex-1 relative mt-16 mb-20 w-full h-full">
+<!-- Interactive Map Background Placeholder -->
+<div class="absolute inset-0 map-bg w-full h-full z-0 overflow-hidden" id="map-container">
+<!-- Simulated Map Elements via SVG -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1000 800">
+<!-- Topography lines (abstract) -->
+<path d="M 0 200 Q 250 300 500 150 T 1000 250" fill="none" opacity="0.5" stroke="#9ca3af" stroke-width="0.5"></path>
+<path d="M 0 300 Q 300 400 600 250 T 1000 400" fill="none" opacity="0.5" stroke="#9ca3af" stroke-width="0.5"></path>
+<path d="M 0 450 Q 200 600 450 500 T 1000 650" fill="none" opacity="0.5" stroke="#9ca3af" stroke-width="0.5"></path>
+<!-- Risk Polygons -->
+<polygon class="polygon-high pointer-events-auto cursor-pointer" onclick="openDetails('LS-021', 'High', 87)" points="200,300 350,250 400,350 250,450"></polygon>
+<polygon class="polygon-moderate pointer-events-auto cursor-pointer" onclick="openDetails('LS-045', 'Moderate', 62)" points="600,400 750,300 850,450 700,550"></polygon>
+</svg>
+<!-- Map Markers -->
+<div class="absolute top-[35%] left-[30%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer group" onclick="openDetails('LS-021', 'High', 87)">
+<div class="relative flex items-center justify-center">
+<span class="absolute inline-flex h-8 w-8 rounded-full bg-critical opacity-40 animate-ping"></span>
+<div class="w-6 h-6 bg-critical rounded-full border-2 border-white shadow-md flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+</div>
+</div>
+<div class="absolute top-full left-1/2 -translate-x-1/2 mt-1 bg-surface text-on-surface font-label-sm px-2 py-1 rounded shadow-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+                    LS-021
+                </div>
+</div>
+<div class="absolute top-[50%] left-[75%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer group">
+<div class="relative flex items-center justify-center">
+<div class="w-5 h-5 bg-warning rounded-full border-2 border-white shadow-md flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[12px]">sensors</span>
+</div>
+</div>
+<div class="absolute top-full left-1/2 -translate-x-1/2 mt-1 bg-surface text-on-surface font-label-sm px-2 py-1 rounded shadow-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+                    Sensor #402
+                </div>
+</div>
+<div class="absolute top-[20%] left-[60%] -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer group">
+<div class="relative flex items-center justify-center">
+<div class="w-5 h-5 bg-primary rounded-full border-2 border-white shadow-md flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[12px]">person_pin</span>
+</div>
+</div>
+<div class="absolute top-full left-1/2 -translate-x-1/2 mt-1 bg-surface text-on-surface font-label-sm px-2 py-1 rounded shadow-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+                    Field Rep #12
+                </div>
+</div>
+</div>
+<!-- Map Controls (Floating Right) -->
+<div class="absolute top-6 right-6 flex flex-col gap-2 z-20">
+<div class="bg-surface rounded-lg shadow-sm border border-surface-variant flex flex-col overflow-hidden">
+<button class="p-2 hover:bg-surface-variant text-on-surface transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+<div class="h-px w-full bg-surface-variant"></div>
+<button class="p-2 hover:bg-surface-variant text-on-surface transition-colors">
+<span class="material-symbols-outlined">remove</span>
+</button>
+</div>
+<button class="bg-surface rounded-lg p-2 shadow-sm border border-surface-variant hover:bg-surface-variant text-on-surface transition-colors mt-2">
+<span class="material-symbols-outlined">my_location</span>
+</button>
+<button class="bg-surface rounded-lg p-2 shadow-sm border border-surface-variant hover:bg-surface-variant text-on-surface transition-colors mt-2">
+<span class="material-symbols-outlined">layers</span>
+</button>
+</div>
+<!-- Details Bottom Sheet / Overlay Card -->
+<div class="absolute bottom-6 left-6 right-6 md:left-6 md:right-auto md:w-96 bg-surface rounded-xl shadow-lg border-l-4 border-l-critical border-t border-r border-b border-surface-variant z-30 transition-transform duration-300 transform translate-y-0 opacity-100 flex flex-col" id="details-card">
+<div class="p-4 border-b border-surface-variant flex justify-between items-start">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Landslide Zone LS-021</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        East Khasi Hills Coordinates
+                    </p>
+</div>
+<button class="text-outline hover:bg-surface-variant rounded-full p-1 transition-colors" onclick="closeDetails()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-4">
+<div class="flex justify-between items-center">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Risk Level</span>
+<span class="font-data-mono text-data-mono text-critical font-bold text-lg">HIGH</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">AI Score</span>
+<span class="font-display-lg text-headline-md text-primary font-bold">87<span class="text-sm font-normal text-outline">/100</span></span>
+</div>
+</div>
+<div class="bg-surface-variant rounded p-3">
+<h3 class="font-label-sm text-label-sm text-on-surface font-semibold mb-2 uppercase">Risk Factors</h3>
+<ul class="flex flex-col gap-2 font-body-md text-sm">
+<li class="flex justify-between">
+<span class="text-on-surface-variant">Rainfall</span>
+<span class="text-critical font-medium">High (120mm/24h)</span>
+</li>
+<li class="flex justify-between">
+<span class="text-on-surface-variant">Soil Moisture</span>
+<span class="text-warning font-medium">High (85%)</span>
+</li>
+<li class="flex justify-between">
+<span class="text-on-surface-variant">Ground Movement</span>
+<span class="text-critical font-medium flex items-center gap-1">Increasing <span class="material-symbols-outlined text-[14px]">trending_up</span></span>
+</li>
+</ul>
+</div>
+<button class="w-full bg-safety text-white font-body-md font-medium py-2 rounded-lg hover:bg-primary transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">assignment_add</span>
+                    Deploy Field Team
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface-container dark:bg-surface-container text-secondary-fixed-dim dark:text-secondary-fixed-dim font-label-lg text-label-lg uppercase tracking-widest font-headline-sm text-headline-sm text-primary docked full-width bottom-0 rounded-t-xl bg-surface-container dark:bg-surface-container flat no shadows fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter py-2 backdrop-blur-md bg-opacity-80 md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:text-secondary-fixed dark:hover:text-secondary-fixed transition-all w-16" href="#">
+<span class="material-symbols-outlined mb-1">dashboard</span>
+<span class="text-[10px]">HOME</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-container text-on-secondary-container dark:text-on-secondary-container rounded-full px-4 py-1 w-16 scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">map</span>
+<span class="text-[10px] font-bold">MAP</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:text-secondary-fixed dark:hover:text-secondary-fixed transition-all w-16" href="#">
+<span class="material-symbols-outlined mb-1">assignment</span>
+<span class="text-[10px]">TASKS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:text-secondary-fixed dark:hover:text-secondary-fixed transition-all w-16" href="#">
+<span class="material-symbols-outlined mb-1">add_chart</span>
+<span class="text-[10px]">REPORT</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:text-secondary-fixed dark:hover:text-secondary-fixed transition-all w-16" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="text-[10px]">PROFILE</span>
+</a>
+</nav>
+<!-- Desktop SideNav Placeholder (Hidden on mobile) -->
+<aside class="hidden md:flex flex-col fixed top-16 left-0 h-[calc(100vh-4rem)] w-64 bg-surface border-r border-surface-variant z-40 overflow-y-auto">
+<div class="p-4">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-variant transition-colors mb-1" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body-md font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-mint-accent text-safety font-medium mb-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">map</span>
+<span class="font-body-md">Risk Map</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-variant transition-colors mb-1" href="#">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-body-md font-medium">Tasks</span>
+</a>
+</div>
+</aside>
+<script>
+        function closeDetails() {
+            const card = document.getElementById('details-card');
+            card.style.transform = 'translateY(150%)';
+            card.style.opacity = '0';
+            setTimeout(() => {
+                card.style.display = 'none';
+            }, 300);
+        }
+
+        function openDetails(id, risk, score) {
+            const card = document.getElementById('details-card');
+            card.style.display = 'flex';
+            
+            // In a real app, we'd update content dynamically here based on ID
+            // For now, just animate it back in
+            setTimeout(() => {
+                card.style.transform = 'translateY(0)';
+                card.style.opacity = '1';
+            }, 10);
+        }
+    </script>
+
+
+</body></html>

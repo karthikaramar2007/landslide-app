@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ભૂસ્ખલન એલર્ટ AI</string>
+    <string name="app_subtitle">ઉત્તર-પૂર્વ ભારત માટે AI-આધારિત પૂર્વ ચેતવણી સિસ્ટમ</string>
+    <string name="login_title">સાઇન ઇન કરો</string>
+    <string name="login_welcome">ઉત્તર-પૂર્વ ભારત ભૂસ્ખલન જોખમ વ્યવસ્થાપન</string>
+    <string name="email_or_user_id">ઇમેઇલ / વપરાશકર્તા ID</string>
+    <string name="password">પાસવર્ડ</string>
+    <string name="login_button">લગિન</string>
+    <string name="select_role">ભૂમિકા પસંદ કરો</string>
+    <string name="role_field_officer">ફિલ્ડ ઓફિસર</string>
+    <string name="role_citizen">નાગરિક</string>
+    <string name="nav_home">હોમ</string>
+    <string name="nav_map">નકશો</string>
+    <string name="nav_tasks">કાર્યો</string>
+    <string name="nav_report">રિપોર્ટ</string>
+    <string name="nav_my_reports">મારા રિપોર્ટ</string>
+    <string name="nav_alerts">એલર્ટ્સ</string>
+    <string name="nav_profile">પ્રોફાઇલ</string>
+    <string name="incident_landslide">ભૂસ્ખલન</string>
+    <string name="incident_crack">તિરાડ</string>
+    <string name="incident_slope_movement">ઢાળ ગતિ વિજ્ઞાન</string>
+    <string name="incident_road_blockage">રસ્તાનો અવરોધ</string>
+    <string name="incident_rockfall">ખડક પડવું</string>
+    <string name="incident_flooding">અચાનક પૂર</string>
+    <string name="take_photo">ફોટો લો</string>
+    <string name="submit_report">રિપોર્ટ સબમિટ કરો</string>
+    <string name="profile_sync_center">સિંક સેન્ટર</string>
+    <string name="profile_app_language">એપ ભાષા</string>
+    <string name="profile_settings">સેટિંગ્સ</string>
+    <string name="profile_notifications">સૂચનાઓ</string>
+    <string name="profile_help_guide">મદદ અને માર્ગદર્શિકા</string>
+    <string name="logout">લોગઆઉટ</string>
+</resources>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Landslide Alert AI</string>
+    <string name="app_subtitle">AI-Based Early Warning &amp; Risk Monitoring System for North-East India</string>
+
+    <!-- Login & Roles -->
+    <string name="login_title">LOGIN</string>
+    <string name="login_welcome">North-East India Landslide Risk Management</string>
+    <string name="email_or_user_id">Email / User ID</string>
+    <string name="password">Password</string>
+    <string name="login_button">LOGIN</string>
+    <string name="select_role">SELECT ROLE</string>
+    <string name="role_field_officer">FIELD OFFICER</string>
+    <string name="role_citizen">CITIZEN</string>
+    <string name="brand_hero_title">North-East India Landslide Early Warning System</string>
+    <string name="brand_hero_desc">Real-time AI slope risk monitoring, automated sensor telemetry, and field officer reporting across 8 North-East Indian states.</string>
+    <string name="feature_realtime_gis">Real-time 8-State GIS Risk Mapping</string>
+    <string name="feature_iot_telemetry">IoT Soil &amp; Rainfall Sensor Telemetry</string>
+    <string name="feature_offline_sync">Offline Field Reporting &amp; Room Sync</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_home">HOME</string>
+    <string name="nav_map">MAP</string>
+    <string name="nav_tasks">TASKS</string>
+    <string name="nav_report">REPORT</string>
+    <string name="nav_my_reports">MY REPORTS</string>
+    <string name="nav_alerts">ALERTS</string>
+    <string name="nav_profile">PROFILE</string>
+
+    <!-- Field Officer & Citizen Home -->
+    <string name="greeting_officer">GOOD MORNING, FIELD OFFICER</string>
+    <string name="greeting_citizen">LANDSLIDE RISK ALERT</string>
+    <string name="location_district">Tawang, Arunachal Pradesh</string>
+    <string name="current_risk">CURRENT RISK</string>
+    <string name="active_warning">ACTIVE WARNING</string>
+    <string name="todays_priorities">TODAY\'S PRIORITIES</string>
+    <string name="active_alerts">Active Alerts</string>
+    <string name="high_risk_zones">High Risk Zones</string>
+    <string name="monitored_locations">Monitored Locations</string>
+    <string name="active_iot_sensors">Active IoT Sensors</string>
+    <string name="field_reports_count">Field Reports</string>
+
+    <!-- Incident Types -->
+    <string name="incident_landslide">Landslide</string>
+    <string name="incident_crack">Ground Crack</string>
+    <string name="incident_slope_movement">Slope Movement</string>
+    <string name="incident_road_blockage">Road Blockage</string>
+    <string name="incident_rockfall">Rockfall</string>
+    <string name="incident_flooding">Flash Flooding</string>
+
+    <!-- Map & GIS -->
+    <string name="map_title">North-East India GIS Risk Map</string>
+    <string name="map_legend_critical">Critical (80-100)</string>
+    <string name="map_legend_high">High (60-79)</string>
+    <string name="map_legend_moderate">Moderate (40-59)</string>
+    <string name="map_legend_low">Low (&lt;40)</string>
+    <string name="layer_street">Street Map</string>
+    <string name="layer_satellite">Satellite View</string>
+    <string name="layer_terrain">Terrain Topography</string>
+    <string name="layer_risk_zones">Risk Zones</string>
+    <string name="layer_iot_sensors">IoT Sensors</string>
+    <string name="layer_historical">Historical Landslides</string>
+
+    <!-- Report Workflow -->
+    <string name="step_observation">1. OBSERVATION</string>
+    <string name="step_evidence">2. EVIDENCE &amp; GPS</string>
+    <string name="step_confirm">3. CONFIRM &amp; SUBMIT</string>
+    <string name="take_photo">TAKE PHOTO</string>
+    <string name="retake_photo">RETAKE</string>
+    <string name="confirm_photo">CONFIRM PHOTO</string>
+    <string name="record_video">RECORD VIDEO</string>
+    <string name="gps_location_captured">GPS LOCATION CAPTURED</string>
+    <string name="field_notes">Field Notes &amp; Observations</string>
+    <string name="submit_report">SUBMIT REPORT</string>
+    <string name="report_submitted_success">REPORT SUBMITTED SUCCESSFULLY</string>
+
+    <!-- Profile Options & Sub-pages -->
+    <string name="profile_sync_center">Sync Centre</string>
+    <string name="profile_app_language">App Language / भाषा</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_notifications">Notifications</string>
+    <string name="profile_help_guide">Help &amp; Protocol Guide</string>
+    <string name="logout">LOGOUT</string>
+
+    <!-- Settings Titles -->
+    <string name="settings_title">Application Settings</string>
+    <string name="setting_appearance">Appearance &amp; Dark Mode</string>
+    <string name="setting_map_options">GIS Map Settings</string>
+    <string name="setting_location_services">High-Accuracy Location Services</string>
+    <string name="setting_auto_sync">Auto Sync over Cellular/Wi-Fi</string>
+    <string name="setting_data_usage">Data Usage &amp; Cache</string>
+    <string name="setting_privacy">Privacy &amp; Security</string>
+
+    <!-- Statuses -->
+    <string name="online">ONLINE</string>
+    <string name="offline">OFFLINE</string>
+    <string name="saved_offline">REPORT SAVED OFFLINE</string>
+    <string name="synced">SYNCED</string>
+    <string name="sync_now">SYNC NOW</string>
+
+    <!-- Error Messages -->
+    <string name="camera_permission_denied">Camera permission is required to capture incident evidence.</string>
+    <string name="gps_permission_denied">Location permission is required to obtain precise coordinates.</string>
+    <string name="retry_permission">GRANT PERMISSION / RETRY</string>
+
+    <!-- Citizen Home -->
+    <string name="citizen_location_title">YOUR LOCATION RISK STATUS</string>
+    <string name="am_i_in_danger">AM I IN DANGER?</string>
+    <string name="no_active_warning">No active warnings for your area</string>
+    <string name="report_an_incident">REPORT AN INCIDENT</string>
+
+    <!-- Safety -->
+    <string name="safety_instructions">Safety Instructions</string>
+
+    <!-- Officer Home -->
+    <string name="start_priority_task">START PRIORITY TASK</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">भूस्खलन अलर्ट AI</string>
+    <string name="app_subtitle">उत्तर-पूर्व भारतासाठी AI पूर्वसूचना प्रणाली</string>
+    <string name="login_title">साइन इन करा</string>
+    <string name="login_welcome">उत्तर-पूर्व भारत भूस्खलन धोका व्यवस्थापन</string>
+    <string name="email_or_user_id">ईमेल / वापरकर्ता आयडी</string>
+    <string name="password">पासवर्ड</string>
+    <string name="login_button">लॉगिन</string>
+    <string name="select_role">भूमिका निवडा</string>
+    <string name="role_field_officer">फील्ड अधिकारी</string>
+    <string name="role_citizen">नागरीक</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_map">नकाशा</string>
+    <string name="nav_tasks">कार्ये</string>
+    <string name="nav_report">रिपोर्ट</string>
+    <string name="nav_my_reports">माझे रिपोर्ट्स</string>
+    <string name="nav_alerts">अलर्ट्स</string>
+    <string name="nav_profile">प्रोफाईल</string>
+    <string name="incident_landslide">भूस्खलन</string>
+    <string name="incident_crack">भेग</string>
+    <string name="incident_slope_movement">उतार हालचाल</string>
+    <string name="incident_road_blockage">रस्ता अडथळा</string>
+    <string name="incident_rockfall">दगड कोसळणे</string>
+    <string name="incident_flooding">अचानक पूर</string>
+    <string name="take_photo">फोटो घ्या</string>
+    <string name="submit_report">रिपोर्ट सबमिट करा</string>
+    <string name="profile_sync_center">सिंक सेंटर</string>
+    <string name="profile_app_language">ॲप भाषा</string>
+    <string name="profile_settings">सेटिंग्ज</string>
+    <string name="profile_notifications">सूचना</string>
+    <string name="profile_help_guide">मदत आणि मार्गदर्शक</string>
+    <string name="logout">लॉगआउट</string>
+</resources>

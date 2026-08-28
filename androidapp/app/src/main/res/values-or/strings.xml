@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ଭୂସ୍ଖଳନ ଆଲର୍ଟ AI</string>
+    <string name="app_subtitle">ଉତ୍ତର-ପୂର୍ବ ଭାରତ ପାଇଁ AI ଆଗୁଆ ସୂଚନା ବ୍ୟବସ୍ଥା</string>
+    <string name="login_title">ସାଇନ୍ ଇନ୍ କରନ୍ତୁ</string>
+    <string name="login_welcome">ଉତ୍ତର-ପୂର୍ବ ଭାରତ ଭୂସ୍ଖଳନ ବିପଦ ପରିଚାଳନା</string>
+    <string name="email_or_user_id">ଇମେଲ୍ / ୟୁଜର୍ ଆଇଡି</string>
+    <string name="password">ପାସୱାର୍ଡ</string>
+    <string name="login_button">ଲଗଇନ୍</string>
+    <string name="select_role">ଭୂମିକା ଚୟନ କରନ୍ତୁ</string>
+    <string name="role_field_officer">ଫିଲ୍ଡ ଅଫିସର</string>
+    <string name="role_citizen">ନାଗରିକ</string>
+    <string name="nav_home">ହୋମ୍</string>
+    <string name="nav_map">ମ୍ୟାପ୍</string>
+    <string name="nav_tasks">କାର୍ଯ୍ୟ</string>
+    <string name="nav_report">ରିପୋର୍ଟ</string>
+    <string name="nav_my_reports">ମୋର ରିପୋର୍ଟ</string>
+    <string name="nav_alerts">ଆଲର୍ଟ</string>
+    <string name="nav_profile">ପ୍ରୋଫାଇଲ୍</string>
+    <string name="incident_landslide">ଭୂସ୍ଖଳନ</string>
+    <string name="incident_crack">ଫାଟ</string>
+    <string name="incident_slope_movement">ଢାଲ ଗତି</string>
+    <string name="incident_road_blockage">ରାସ୍ତା ଅବରୋଧ</string>
+    <string name="incident_rockfall">ପଥର ଖସିବା</string>
+    <string name="incident_flooding">ଆକସ୍ମିକ ବନ୍ୟା</string>
+    <string name="take_photo">ଫଟୋ ଉଠାନ୍ତୁ</string>
+    <string name="submit_report">ରିପୋର୍ଟ ଦାଖଲ କରନ୍ତୁ</string>
+    <string name="profile_sync_center">ସିଙ୍କ୍ ସେଣ୍ଟର</string>
+    <string name="profile_app_language">ଆପ୍ ଭାଷା</string>
+    <string name="profile_settings">ସେଟିଂସ</string>
+    <string name="profile_notifications">ବିଜ୍ଞପ୍ତି</string>
+    <string name="profile_help_guide">ସାହାଯ୍ୟ ଓ ନିର୍ଦ୍ଦେଶିକା</string>
+    <string name="logout">ଲଗଆଉଟ୍</string>
+</resources>

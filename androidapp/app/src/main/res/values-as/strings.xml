@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ভূমিস্খলন সতৰ্কবাৰ্তা AI</string>
+    <string name="app_subtitle">উত্তৰ-পূব ভাৰতৰ বাবে AI ভিত্তিক আগতীয়া সতৰ্কবাৰ্তা ব্যৱস্থা</string>
+    <string name="login_title">ছাইন ইন কৰক</string>
+    <string name="login_welcome">উত্তৰ-পূব ভাৰত ভূমিস্খলন বিপদাশংকা প্ৰবন্ধ কৰক</string>
+    <string name="email_or_user_id">ইমেইল / ব্যৱহাৰকাৰী আইডি</string>
+    <string name="password">পাছৱৰ্ড</string>
+    <string name="login_button">লগইন</string>
+    <string name="select_role">ভূমিকা বাছনি কৰক</string>
+    <string name="role_field_officer">ক্ষেত্ৰ বিষয়া</string>
+    <string name="role_citizen">নাগৰিক</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_map">মানচিত্ৰ</string>
+    <string name="nav_tasks">কাৰ্যসূচী</string>
+    <string name="nav_report">ৰিপোৰ্ট</string>
+    <string name="nav_my_reports">মোৰ ৰিপোৰ্ট</string>
+    <string name="nav_alerts">সতৰ্কবাৰ্তা</string>
+    <string name="nav_profile">প্রফাইল</string>
+    <string name="incident_landslide">ভূমিস্খলন</string>
+    <string name="incident_crack">ফাট</string>
+    <string name="incident_slope_movement">ঢাল গতি</string>
+    <string name="incident_road_blockage">পথ অৱৰোধ</string>
+    <string name="incident_rockfall">শিলা পতন</string>
+    <string name="incident_flooding">হঠাৎ বানপানী</string>
+    <string name="take_photo">ফটো তোলক</string>
+    <string name="submit_report">ৰিপোৰ্ট জমা দিয়ক</string>
+    <string name="profile_sync_center">চিঙ্ক চেণ্টাৰ</string>
+    <string name="profile_app_language">এপৰ ভাষা</string>
+    <string name="profile_settings">ছেটিংছ</string>
+    <string name="profile_notifications">অধিসূচনা</string>
+    <string name="profile_help_guide">সহায় আৰু নিৰ্দেশিকা</string>
+    <string name="logout">লগআউট</string>
+</resources>

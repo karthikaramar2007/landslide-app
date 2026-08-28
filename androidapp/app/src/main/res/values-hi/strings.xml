@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">भूस्खलन अलर्ट AI</string>
+    <string name="app_subtitle">उत्तर-पूर्व भारत के लिए AI-आधारित पूर्व चेतावनी प्रणाली</string>
+
+    <string name="login_title">कमांड सेंटर में साइन इन करें</string>
+    <string name="login_welcome">उत्तर-पूर्व भारत भूस्खलन जोखिम प्रबंधन</string>
+    <string name="email_or_user_id">ईमेल / यूजर आईडी</string>
+    <string name="password">पासवर्ड</string>
+    <string name="login_button">लॉगिन</string>
+    <string name="select_role">भूमिका चुनें</string>
+    <string name="role_field_officer">फील्ड अधिकारी</string>
+    <string name="role_citizen">नागरिक</string>
+    <string name="brand_hero_title">उत्तर-पूर्व भारत भूस्खलन चेतावनी प्रणाली</string>
+    <string name="brand_hero_desc">8 उत्तर-पूर्वी राज्यों में वास्तविक समय AI जोखिम निगरानी और फील्ड रिपोर्टिंग।</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_map">मानचित्र</string>
+    <string name="nav_tasks">कार्य</string>
+    <string name="nav_report">रिपोर्ट</string>
+    <string name="nav_my_reports">मेरी रिपोर्ट</string>
+    <string name="nav_alerts">अलर्ट</string>
+    <string name="nav_profile">प्रोफाइल</string>
+
+    <string name="greeting_officer">शुभ प्रभात, फील्ड अधिकारी</string>
+    <string name="greeting_citizen">भूस्खलन जोखिम चेतावनी</string>
+    <string name="current_risk">वर्तमान जोखिम</string>
+    <string name="active_warning">सक्रिय चेतावनी</string>
+
+    <string name="incident_landslide">भूस्खलन</string>
+    <string name="incident_crack">दरार</string>
+    <string name="incident_slope_movement">ढलान हलचल</string>
+    <string name="incident_road_blockage">सड़क अवरोध</string>
+    <string name="incident_rockfall">चट्टान गिरना</string>
+    <string name="incident_flooding">अचानक बाढ़</string>
+
+    <string name="take_photo">फोटो लें</string>
+    <string name="submit_report">रिपोर्ट जमा करें</string>
+    <string name="profile_sync_center">सिंक सेंटर</string>
+    <string name="profile_app_language">ऐप भाषा</string>
+    <string name="profile_settings">सेटिंग्स</string>
+    <string name="profile_notifications">सूचनाएं</string>
+    <string name="profile_help_guide">सहायता एवं गाइड</string>
+    <string name="logout">लॉगआउट</string>
+</resources>

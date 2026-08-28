@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">కొండచరియల అలర్ట్ AI</string>
+    <string name="app_subtitle">ఈశాన్య భారతదేశం కోసం AI హెచ్చరిక వ్యవస్థ</string>
+    <string name="login_title">సైన్ ఇన్ చేయండి</string>
+    <string name="login_welcome">ఈశాన్య భారతదేశం కొండచరియల ప్రమాద నిర్వహణ</string>
+    <string name="email_or_user_id">ఇమెయిల్ / యూజర్ ఐడీ</string>
+    <string name="password">పాస్‌వర్డ్</string>
+    <string name="login_button">లాగిన్</string>
+    <string name="select_role">పాత్రను ఎంచుకోండి</string>
+    <string name="role_field_officer">ఫీల్డ్ ఆఫీసర్</string>
+    <string name="role_citizen">పౌరుడు</string>
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_map">మ్యాప్</string>
+    <string name="nav_tasks">టాస్క్‌లు</string>
+    <string name="nav_report">నివేదిక</string>
+    <string name="nav_my_reports">నా నివేదికలు</string>
+    <string name="nav_alerts">అలర్ట్‌లు</string>
+    <string name="nav_profile">ప్రొఫైల్</string>
+    <string name="incident_landslide">కొండచరియలు విరిగిపడటం</string>
+    <string name="incident_crack">బిగుతు / పగులు</string>
+    <string name="incident_slope_movement">వాలు కదలిక</string>
+    <string name="incident_road_blockage">రోడ్డు నిరోధం</string>
+    <string name="incident_rockfall">రాళ్ళు పడటం</string>
+    <string name="incident_flooding">అకస్మాత్తు వరదలు</string>
+    <string name="take_photo">ఫోటో తీయండి</string>
+    <string name="submit_report">నివేదిక సమర్పించండి</string>
+    <string name="profile_sync_center">సింక్ సెంటర్</string>
+    <string name="profile_app_language">యాప్ భాష</string>
+    <string name="profile_settings">సెట్టింగ్‌లు</string>
+    <string name="profile_notifications">నోటిఫికేషన్‌లు</string>
+    <string name="profile_help_guide">సహాయం &amp; మార్గదర్శి</string>
+    <string name="logout">లాగ్ అవుట్</string>
+</resources>

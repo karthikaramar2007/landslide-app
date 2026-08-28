@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Daylight Command Center Color Palette -->
+    <color name="primary_forest">#228B22</color>
+    <color name="secondary_mint">#3EB489</color>
+    <color name="mint_accent">#E8F5E9</color>
+    <color name="background_light">#F9F9FC</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#5F6368</color>
+    
+    <!-- Risk Colors -->
+    <color name="risk_critical">#D32F2F</color>
+    <color name="risk_high">#F57C00</color>
+    <color name="risk_moderate">#F9A825</color>
+    <color name="risk_low">#228B22</color>
+    
+    <color name="outline_grey">#6F7A6A</color>
+    <color name="border_light">#E2E2E5</color>
+</resources>

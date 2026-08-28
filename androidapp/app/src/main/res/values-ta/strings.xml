@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">நிலச்சரிவு எச்சரிக்கை AI</string>
+    <string name="app_subtitle">வடகிழக்கு இந்தியாவிற்கான AI அடிப்படையிலான முன்னெச்சரிக்கை அமைப்பு</string>
+    <string name="login_title">உள்நுழையவும்</string>
+    <string name="login_welcome">வடகிழக்கு இந்தியா நிலச்சரிவு அபாய மேலாண்மை</string>
+    <string name="email_or_user_id">மின்னஞ்சல் / பயனர் ஐடி</string>
+    <string name="password">கடவுச்சொல்</string>
+    <string name="login_button">உள்நுழை</string>
+    <string name="select_role">பங்கைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="role_field_officer">கள அலுவலர்</string>
+    <string name="role_citizen">குடிமகன்</string>
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_map">வரைபடம்</string>
+    <string name="nav_tasks">பணிகள்</string>
+    <string name="nav_report">அறிக்கை</string>
+    <string name="nav_my_reports">என் அறிக்கைகள்</string>
+    <string name="nav_alerts">எச்சரிக்கைகள்</string>
+    <string name="nav_profile">சுயவிவரம்</string>
+    <string name="incident_landslide">நிலச்சரிவு</string>
+    <string name="incident_crack">விரிசல்</string>
+    <string name="incident_slope_movement">சரிவு இயக்கம்</string>
+    <string name="incident_road_blockage">சாலை அடைப்பு</string>
+    <string name="incident_rockfall">பாறை சரிவு</string>
+    <string name="incident_flooding">திடீர் வெள்ளம்</string>
+    <string name="take_photo">படம் எடுக்கவும்</string>
+    <string name="submit_report">அறிக்கையைச் சமர்ப்பிக்கவும்</string>
+    <string name="profile_sync_center">ஒத்திசைவு மையம்</string>
+    <string name="profile_app_language">செயலி மொழி</string>
+    <string name="profile_settings">அமைப்புகள்</string>
+    <string name="profile_notifications">அறிவிப்புகள்</string>
+    <string name="profile_help_guide">உதவி மற்றும் வழிகாட்டி</string>
+    <string name="logout">வெளியேறு</string>
+</resources>

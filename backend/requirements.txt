@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+supabase
+python-dotenv
+pydantic
+pandas
+numpy
+scikit-learn
+httpx
+python-multipart

@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Mountain Background -->
+    <path
+        android:fillColor="#228B22"
+        android:pathData="M15,95 L55,25 L95,95 Z" />
+    <!-- Secondary Slope Layer -->
+    <path
+        android:fillColor="#3EB489"
+        android:pathData="M45,95 L80,45 L110,95 Z" />
+    <!-- Winding Road Cut -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M25,90 C45,85 50,75 60,70 C70,65 75,55 85,50" />
+    <!-- Rain Cloud Motif -->
+    <path
+        android:fillColor="#1A1C1E"
+        android:pathData="M70,30 C70,24 75,20 81,20 C85,20 89,22 91,25 C93,24 96,24 98,26 C101,28 102,32 101,35 C104,36 106,39 105,42 C104,45 101,47 98,47 L72,47 C68,47 65,44 65,40 C65,35 68,31 70,30 Z" />
+    <!-- Rain Drops -->
+    <path
+        android:fillColor="#3EB489"
+        android:pathData="M73,52 L71,57 M82,52 L80,57 M91,52 L89,57 M99,52 L97,57"
+        android:strokeColor="#3EB489"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+    <!-- AI Sensor Pulse Badge -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M55,25 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>
