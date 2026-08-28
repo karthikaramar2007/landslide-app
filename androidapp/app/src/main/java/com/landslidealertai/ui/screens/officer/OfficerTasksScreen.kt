@@ -7,8 +7,10 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.landslidealertai.R
 import com.landslidealertai.data.repository.LandslideRepository
 import com.landslidealertai.domain.model.TaskState
 import com.landslidealertai.services.LocationService
@@ -23,7 +25,11 @@ fun OfficerTasksScreen(
     onOpenVerification: (String) -> Unit
 ) {
     var selectedTab by remember { mutableStateOf(0) }
-    val tabs = listOf("ASSIGNED", "IN PROGRESS", "COMPLETED")
+    val tabs = listOf(
+        stringResource(R.string.tasks_assigned),
+        stringResource(R.string.tasks_in_progress),
+        stringResource(R.string.tasks_completed)
+    )
 
     val allTasks by repository.tasks.collectAsState(initial = emptyList())
     val coroutineScope = rememberCoroutineScope()
@@ -65,7 +71,7 @@ fun OfficerTasksScreen(
                 contentAlignment = androidx.compose.ui.Alignment.Center
             ) {
                 Text(
-                    text = "No tasks found in '${tabs[selectedTab]}' state.",
+                    text = stringResource(R.string.no_tasks_found),
                     style = MaterialTheme.typography.bodyLarge,
                     color = SecondaryText
                 )

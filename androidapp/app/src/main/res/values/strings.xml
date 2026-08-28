@@ -3,7 +3,7 @@
     <string name="app_name">Landslide Alert AI</string>
     <string name="app_subtitle">AI-Based Early Warning &amp; Risk Monitoring System for North-East India</string>
 
-    <!-- Login & Roles -->
+    <!-- Login &amp; Roles -->
     <string name="login_title">LOGIN</string>
     <string name="login_welcome">North-East India Landslide Risk Management</string>
     <string name="email_or_user_id">Email / User ID</string>
@@ -17,6 +17,9 @@
     <string name="feature_realtime_gis">Real-time 8-State GIS Risk Mapping</string>
     <string name="feature_iot_telemetry">IoT Soil &amp; Rainfall Sensor Telemetry</string>
     <string name="feature_offline_sync">Offline Field Reporting &amp; Room Sync</string>
+    <string name="error_empty_credentials">Please enter your email and password.</string>
+    <string name="error_invalid_credentials">Invalid credentials. Please try again.</string>
+    <string name="error_login_failed">Login failed. Check your connection.</string>
 
     <!-- Navigation Tabs -->
     <string name="nav_home">HOME</string>
@@ -27,10 +30,13 @@
     <string name="nav_alerts">ALERTS</string>
     <string name="nav_profile">PROFILE</string>
 
-    <!-- Field Officer & Citizen Home -->
+    <!-- Field Officer &amp; Citizen Home -->
     <string name="greeting_officer">GOOD MORNING, FIELD OFFICER</string>
     <string name="greeting_citizen">LANDSLIDE RISK ALERT</string>
-    <string name="location_district">Tawang, Arunachal Pradesh</string>
+    <string name="location_district">Current Location</string>
+    <string name="current_location_label">CURRENT LOCATION</string>
+    <string name="location_unavailable">Location unavailable</string>
+    <string name="location_locating">Locating&#8230;</string>
     <string name="current_risk">CURRENT RISK</string>
     <string name="active_warning">ACTIVE WARNING</string>
     <string name="todays_priorities">TODAY\'S PRIORITIES</string>
@@ -39,6 +45,14 @@
     <string name="monitored_locations">Monitored Locations</string>
     <string name="active_iot_sensors">Active IoT Sensors</string>
     <string name="field_reports_count">Field Reports</string>
+    <string name="monitored_risk_zones">MONITORED RISK ZONES (NORTH-EAST INDIA)</string>
+    <string name="inspect_action">INSPECT</string>
+
+    <!-- Tasks -->
+    <string name="tasks_assigned">ASSIGNED</string>
+    <string name="tasks_in_progress">IN PROGRESS</string>
+    <string name="tasks_completed">COMPLETED</string>
+    <string name="no_tasks_found">No tasks found in this category.</string>
 
     <!-- Incident Types -->
     <string name="incident_landslide">Landslide</string>
@@ -48,18 +62,24 @@
     <string name="incident_rockfall">Rockfall</string>
     <string name="incident_flooding">Flash Flooding</string>
 
-    <!-- Map & GIS -->
+    <!-- Map &amp; GIS -->
     <string name="map_title">North-East India GIS Risk Map</string>
-    <string name="map_legend_critical">Critical (80-100)</string>
-    <string name="map_legend_high">High (60-79)</string>
-    <string name="map_legend_moderate">Moderate (40-59)</string>
-    <string name="map_legend_low">Low (&lt;40)</string>
+    <string name="map_risk_score">RISK SCORE</string>
+    <string name="map_legend_critical">Critical (80–100)</string>
+    <string name="map_legend_high">High (60–79)</string>
+    <string name="map_legend_moderate">Moderate (40–59)</string>
+    <string name="map_legend_low">Low (0–39)</string>
+    <string name="map_live_risk_zones">LIVE RISK ZONES</string>
+    <string name="map_zoom_in_prompt">Zoom into North-East India to see risk data.</string>
+    <string name="map_no_zones">No active risk zones detected in this area.</string>
     <string name="layer_street">Street Map</string>
     <string name="layer_satellite">Satellite View</string>
     <string name="layer_terrain">Terrain Topography</string>
     <string name="layer_risk_zones">Risk Zones</string>
     <string name="layer_iot_sensors">IoT Sensors</string>
     <string name="layer_historical">Historical Landslides</string>
+    <string name="map_layer_controls">GIS Map Layer Controls</string>
+    <string name="apply">APPLY</string>
 
     <!-- Report Workflow -->
     <string name="step_observation">1. OBSERVATION</string>
@@ -73,14 +93,24 @@
     <string name="field_notes">Field Notes &amp; Observations</string>
     <string name="submit_report">SUBMIT REPORT</string>
     <string name="report_submitted_success">REPORT SUBMITTED SUCCESSFULLY</string>
+    <string name="back_to_dashboard">BACK TO DASHBOARD</string>
+    <string name="next_capture_evidence">NEXT: CAPTURE EVIDENCE &amp; GPS</string>
+    <string name="next_confirm">NEXT: CONFIRM</string>
+    <string name="back">BACK</string>
+    <string name="report_synced_online">Your field report has been synced to cloud disaster platform.</string>
+    <string name="report_saved_offline">You are offline. Report saved to Room DB queue and will sync automatically when network restores.</string>
 
-    <!-- Profile Options & Sub-pages -->
+    <!-- Profile Options &amp; Sub-pages -->
     <string name="profile_sync_center">Sync Centre</string>
     <string name="profile_app_language">App Language / भाषा</string>
     <string name="profile_settings">Settings</string>
     <string name="profile_notifications">Notifications</string>
     <string name="profile_help_guide">Help &amp; Protocol Guide</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="protocol_guide">Protocol Guide</string>
     <string name="logout">LOGOUT</string>
+    <string name="select_language">Select Application Language</string>
+    <string name="language_active">ACTIVE</string>
 
     <!-- Settings Titles -->
     <string name="settings_title">Application Settings</string>
@@ -90,6 +120,7 @@
     <string name="setting_auto_sync">Auto Sync over Cellular/Wi-Fi</string>
     <string name="setting_data_usage">Data Usage &amp; Cache</string>
     <string name="setting_privacy">Privacy &amp; Security</string>
+    <string name="setting_background_monitoring">Background Hazard Warning Service</string>
 
     <!-- Statuses -->
     <string name="online">ONLINE</string>
@@ -108,10 +139,28 @@
     <string name="am_i_in_danger">AM I IN DANGER?</string>
     <string name="no_active_warning">No active warnings for your area</string>
     <string name="report_an_incident">REPORT AN INCIDENT</string>
+    <string name="view_emergency_warning">VIEW EMERGENCY WARNING &amp; SAFETY GUIDELINES</string>
 
     <!-- Safety -->
     <string name="safety_instructions">Safety Instructions</string>
 
     <!-- Officer Home -->
     <string name="start_priority_task">START PRIORITY TASK</string>
+
+    <!-- Help &amp; Protocol Guide -->
+    <string name="help_app_features_title">App Features</string>
+    <string name="help_app_features_content">Use the map to view risk zones. Tap Report to submit incidents with photos and GPS. Ensure you have network connectivity for real-time sync, otherwise it saves offline.</string>
+    <string name="help_location_title">Location Services</string>
+    <string name="help_location_content">Ensure Location Services (GPS) are enabled. The app utilizes Fused Location Provider Client with reverse geocoding to resolve exact place names.</string>
+    <string name="protocol_sop_title">Field Incident Reporting SOP</string>
+    <string name="protocol_sop_content">Select the observed hazard type (Landslide, Crack, Road Blockage, Flooding). Capture clear photo evidence using camera, ensure GPS signal lock, and submit report. If offline, the report saves automatically to local Room DB queue.</string>
+    <string name="protocol_risk_score_title">AI Risk Score &amp; Thresholds Explained</string>
+    <string name="protocol_risk_score_content">Risk scores are generated via real-time telemetry: 80-100 CRITICAL (Red) Immediate evacuation; 60-79 HIGH (Orange) Dispatch field team; 40-59 MODERATE (Yellow) Monitor sensors; Under 40 LOW (Green) Normal operations.</string>
+    <string name="protocol_helplines_title">Emergency Helplines &amp; Field Safety Protocol</string>
+    <string name="protocol_helplines_content">National Disaster Management Helpline: 1070. State Disaster Control Room: 1077. Do not approach active slope failures without protective gear.</string>
+
+    <!-- Sync Center -->
+    <string name="sync_center_title">Sync Centre</string>
+    <string name="connected">Connected (Cellular / Wi-Fi)</string>
+    <string name="disconnected">Disconnected (Room Queue Active)</string>
 </resources>

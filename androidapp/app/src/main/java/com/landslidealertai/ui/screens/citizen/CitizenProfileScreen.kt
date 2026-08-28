@@ -113,9 +113,9 @@ fun CitizenProfileScreen(
             HorizontalDivider(color = BorderLight)
 
             ProfileOptionRow(
-                icon = Icons.Default.Help,
-                title = "Help & Support",
-                subtitle = "App features & usage",
+                icon = Icons.Default.HelpCenter,
+                title = stringResource(R.string.help_support),
+                subtitle = "FAQs & User Guide",
                 onClick = onOpenHelp
             )
 
@@ -123,8 +123,8 @@ fun CitizenProfileScreen(
 
             ProfileOptionRow(
                 icon = Icons.Default.MenuBook,
-                title = "Protocol Guide",
-                subtitle = "Reporting guide & emergency helplines",
+                title = stringResource(R.string.protocol_guide),
+                subtitle = "SOPs & Emergency Helplines",
                 onClick = onOpenProtocol
             )
         }

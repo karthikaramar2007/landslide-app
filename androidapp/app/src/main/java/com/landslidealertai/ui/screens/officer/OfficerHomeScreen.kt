@@ -86,11 +86,6 @@ fun OfficerHomeScreen(
                         style = MaterialTheme.typography.headlineLarge.copy(fontSize = 20.sp, fontWeight = FontWeight.Bold),
                         color = ForestGreen
                     )
-                    Text(
-                        text = stringResource(R.string.location_district),
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = SecondaryText
-                    )
                 }
 
                 Surface(

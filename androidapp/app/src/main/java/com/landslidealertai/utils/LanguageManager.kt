@@ -48,10 +48,9 @@ object LanguageManager {
         _currentLanguage.value = language
         val prefs = getPrefs(context)
         prefs.edit().putString(KEY_LANG, language.code).apply()
+        // AppCompatDelegate.setApplicationLocales triggers recreation gracefully —
+        // do NOT call context.recreate() here (causes double-recreation + rememberSaveable loss)
         setAppLocale(context, language.code)
-        if (context is android.app.Activity) {
-            context.recreate()
-        }
     }
 
     fun setAppLocale(context: Context, languageCode: String): Context {

@@ -60,7 +60,8 @@ fun AppNavGraph(
     repository: LandslideRepository,
     locationService: LocationService
 ) {
-    var currentUserRole by remember { mutableStateOf<UserRole?>(null) }
+    val currentUserRoleState = androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf<String?>(null) }
+    val currentUserRole = currentUserRoleState.value?.let { UserRole.valueOf(it) }
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = navBackStackEntry?.destination?.route
 
@@ -202,7 +203,7 @@ fun AppNavGraph(
                     LoginScreen(
                         repository = repository,
                         onLoginSuccess = { role ->
-                            currentUserRole = role
+                            currentUserRoleState.value = role.name
                             val targetRoute = if (role == UserRole.FIELD_OFFICER) Screen.OfficerHome.route else Screen.CitizenHome.route
                             navController.navigate(targetRoute) {
                                 popUpTo(Screen.Login.route) { inclusive = true }
@@ -255,7 +256,7 @@ fun AppNavGraph(
                         onOpenHelp = { navController.navigate(Screen.ProfileHelp.route) },
                         onOpenProtocol = { navController.navigate(Screen.ProfileProtocol.route) },
                         onLogout = {
-                            currentUserRole = null
+                            currentUserRoleState.value = null
                             navController.navigate(Screen.Login.route) {
                                 popUpTo(0)
                             }
@@ -302,7 +303,7 @@ fun AppNavGraph(
                         onOpenHelp = { navController.navigate(Screen.ProfileHelp.route) },
                         onOpenProtocol = { navController.navigate(Screen.ProfileProtocol.route) },
                         onLogout = {
-                            currentUserRole = null
+                            currentUserRoleState.value = null
                             navController.navigate(Screen.Login.route) {
                                 popUpTo(0)
                             }

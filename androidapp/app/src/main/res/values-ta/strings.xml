@@ -31,4 +31,13 @@
     <string name="profile_notifications">அறிவிப்புகள்</string>
     <string name="profile_help_guide">உதவி மற்றும் வழிகாட்டி</string>
     <string name="logout">வெளியேறு</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="protocol_guide">Protocol Guide</string>
+    <string name="tasks_assigned">Assigned</string>
+    <string name="tasks_in_progress">In Progress</string>
+    <string name="tasks_completed">Completed</string>
+    <string name="no_tasks_found">No tasks found.</string>
+    <string name="map_risk_score">Risk Score</string>
+    <string name="location_unavailable">Location Unavailable</string>
 </resources>
+

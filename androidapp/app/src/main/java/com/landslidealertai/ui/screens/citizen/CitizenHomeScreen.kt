@@ -140,7 +140,7 @@ fun CitizenHomeScreen(
 
                 Text(
                     text = if (dangerWarningActive)
-                        "HIGH LANDSLIDE RISK DETECTED NEAR YOUR VILLAGE.\nReason: Heavy rainfall (120mm) + Ground displacement.\nAvoid Tawang Pass Cut Road (NH-13). Follow authority instructions."
+                        "HIGH LANDSLIDE RISK DETECTED NEAR YOUR LOCATION.\nReason: Heavy rainfall + Ground displacement.\nFollow authority instructions."
                     else
                         stringResource(R.string.no_active_warning),
                     style = MaterialTheme.typography.bodyLarge,

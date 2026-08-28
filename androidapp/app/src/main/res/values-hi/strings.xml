@@ -2,8 +2,7 @@
 <resources>
     <string name="app_name">भूस्खलन अलर्ट AI</string>
     <string name="app_subtitle">उत्तर-पूर्व भारत के लिए AI-आधारित पूर्व चेतावनी प्रणाली</string>
-
-    <string name="login_title">कमांड सेंटर में साइन इन करें</string>
+    <string name="login_title">लॉगिन</string>
     <string name="login_welcome">उत्तर-पूर्व भारत भूस्खलन जोखिम प्रबंधन</string>
     <string name="email_or_user_id">ईमेल / यूजर आईडी</string>
     <string name="password">पासवर्ड</string>
@@ -13,7 +12,9 @@
     <string name="role_citizen">नागरिक</string>
     <string name="brand_hero_title">उत्तर-पूर्व भारत भूस्खलन चेतावनी प्रणाली</string>
     <string name="brand_hero_desc">8 उत्तर-पूर्वी राज्यों में वास्तविक समय AI जोखिम निगरानी और फील्ड रिपोर्टिंग।</string>
-
+    <string name="error_empty_credentials">कृपया अपना ईमेल और पासवर्ड दर्ज करें।</string>
+    <string name="error_invalid_credentials">अमान्य क्रेडेंशियल। कृपया पुनः प्रयास करें।</string>
+    <string name="error_login_failed">लॉगिन विफल। अपना कनेक्शन जांचें।</string>
     <string name="nav_home">होम</string>
     <string name="nav_map">मानचित्र</string>
     <string name="nav_tasks">कार्य</string>
@@ -21,25 +22,71 @@
     <string name="nav_my_reports">मेरी रिपोर्ट</string>
     <string name="nav_alerts">अलर्ट</string>
     <string name="nav_profile">प्रोफाइल</string>
-
     <string name="greeting_officer">शुभ प्रभात, फील्ड अधिकारी</string>
     <string name="greeting_citizen">भूस्खलन जोखिम चेतावनी</string>
+    <string name="location_district">वर्तमान स्थान</string>
+    <string name="location_unavailable">स्थान अनुपलब्ध</string>
+    <string name="location_locating">स्थान खोजा जा रहा है…</string>
     <string name="current_risk">वर्तमान जोखिम</string>
     <string name="active_warning">सक्रिय चेतावनी</string>
-
+    <string name="active_alerts">सक्रिय अलर्ट</string>
+    <string name="high_risk_zones">उच्च जोखिम क्षेत्र</string>
+    <string name="active_iot_sensors">सक्रिय IoT सेंसर</string>
+    <string name="field_reports_count">फील्ड रिपोर्ट</string>
+    <string name="monitored_risk_zones">निगरानी क्षेत्र (उत्तर-पूर्व भारत)</string>
+    <string name="inspect_action">निरीक्षण</string>
+    <string name="tasks_assigned">नियुक्त</string>
+    <string name="tasks_in_progress">जारी</string>
+    <string name="tasks_completed">पूर्ण</string>
+    <string name="no_tasks_found">इस श्रेणी में कोई कार्य नहीं।</string>
     <string name="incident_landslide">भूस्खलन</string>
     <string name="incident_crack">दरार</string>
     <string name="incident_slope_movement">ढलान हलचल</string>
     <string name="incident_road_blockage">सड़क अवरोध</string>
     <string name="incident_rockfall">चट्टान गिरना</string>
     <string name="incident_flooding">अचानक बाढ़</string>
-
+    <string name="map_title">उत्तर-पूर्व भारत GIS जोखिम मानचित्र</string>
+    <string name="map_risk_score">જોખમ સ્કોર</string>
+    <string name="map_legend_critical">गंभीर (80–100)</string>
+    <string name="map_legend_high">उच्च (60–79)</string>
+    <string name="map_legend_moderate">मध्यम (40–59)</string>
+    <string name="map_legend_low">निम्न (0–39)</string>
+    <string name="map_live_risk_zones">लाइव जोखिम क्षेत्र</string>
     <string name="take_photo">फोटो लें</string>
+    <string name="retake_photo">पुनः लें</string>
+    <string name="confirm_photo">फोटो पुष्टि करें</string>
+    <string name="field_notes">फील्ड नोट्स और अवलोकन</string>
     <string name="submit_report">रिपोर्ट जमा करें</string>
+    <string name="report_submitted_success">रिपोर्ट सफलतापूर्वक जमा</string>
+    <string name="back_to_dashboard">डैशबोर्ड पर वापस</string>
+    <string name="back">वापस</string>
     <string name="profile_sync_center">सिंक सेंटर</string>
     <string name="profile_app_language">ऐप भाषा</string>
     <string name="profile_settings">सेटिंग्स</string>
     <string name="profile_notifications">सूचनाएं</string>
     <string name="profile_help_guide">सहायता एवं गाइड</string>
+    <string name="help_support">सहायता</string>
+    <string name="protocol_guide">प्रोटोकॉल गाइड</string>
     <string name="logout">लॉगआउट</string>
+    <string name="select_language">भाषा चुनें</string>
+    <string name="settings_title">एप्लिकेशन सेटिंग्स</string>
+    <string name="setting_appearance">दिखावट और डार्क मोड</string>
+    <string name="setting_location_services">उच्च-सटीकता स्थान सेवाएं</string>
+    <string name="setting_auto_sync">स्वतः सिंक</string>
+    <string name="setting_data_usage">डेटा उपयोग</string>
+    <string name="camera_permission_denied">कैमरा अनुमति आवश्यक है।</string>
+    <string name="gps_permission_denied">स्थान अनुमति आवश्यक है।</string>
+    <string name="retry_permission">अनुमति दें / पुनः प्रयास करें</string>
+    <string name="citizen_location_title">आपकी स्थान जोखिम स्थिति</string>
+    <string name="am_i_in_danger">क्या मैं खतरे में हूं?</string>
+    <string name="no_active_warning">आपके क्षेत्र में कोई सक्रिय चेतावनी नहीं</string>
+    <string name="report_an_incident">घटना रिपोर्ट करें</string>
+    <string name="safety_instructions">सुरक्षा निर्देश</string>
+    <string name="start_priority_task">प्राथमिकता कार्य शुरू करें</string>
+    <string name="help_app_features_title">ऐप विशेषताएं</string>
+    <string name="help_location_title">स्थान सेवाएं</string>
+    <string name="protocol_sop_title">फील्ड रिपोर्टिंग SOP</string>
+    <string name="protocol_risk_score_title">AI जोखिम स्कोर</string>
+    <string name="protocol_helplines_title">आपातकालीन हेल्पलाइन</string>
+    <string name="sync_center_title">सिंक सेंटर</string>
 </resources>
